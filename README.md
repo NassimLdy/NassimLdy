@@ -28,7 +28,7 @@ Graphe de connaissances médical : crawl Wikipedia, extraction d'entités, RDF/O
 <td width="50%" valign="top">
 
 ### 🤖 [Recherche multi-agents](https://github.com/NassimLdy/multi-agent-deep-research)
-Agents planificateur, recherche, vérificateur et synthétiseur qui produisent un rapport dont chaque fait est lié à une citation vérifiée. Projet d'équipe.
+Agents planificateur, recherche, vérificateur et synthétiseur qui produisent un rapport dont chaque fait est lié à une citation vérifiée. Projet d'équipe de 5, dont j'étais le chef d'équipe.
 
 `LangGraph` `Ollama` `Llama 3.1`
 
@@ -100,7 +100,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 </tr>
 </table>
 
-**Aussi :** 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
+**Aussi :** 🌍 prédiction de séismes (85 % de précision) · 📊 Tableau (marché des véhicules électriques) · 📱 TrackrPark (MVP d'application mobile : React Native, Firebase, Mapbox, parcours Startup ESILV)
 
 ## 💼 Expérience
 - **Safran Aircraft Engines** (stage de 10 semaines, 2026) : étude et prototypage de solutions d'automatisation intelligente, 5 prototypes livrés
@@ -113,6 +113,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
   - automatisation du reporting financier sous Excel : macros, alertes automatiques, tri des données
   - suivi budgétaire et analyse des coûts de plusieurs chantiers
   - KPI et reporting client pour tenir les délais
+- **eFounders** (stage de 2 semaines, 2017) : stagiaire développement web, prototype de landing page en HTML/CSS (approche MVP)
 
 ## 🎓 Formation
 - **ESILV** (cycle ingénieur généraliste, spécialisation Data Science & IA, 2024-2027)
@@ -120,6 +121,8 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
   - parcours Startup : gestion de projet agile, conception produit, entrepreneuriat
 - **Swinburne University of Technology** (échange, 2026) : Master of Data Science, dont visualisation de données (projet Tableau)
 - **Lycée Claude Bernard, Paris** (classes préparatoires, filière PSI, 2021-2024) : physique et sciences de l'ingénieur
+
+**Langues :** français et arabe (natifs), anglais (professionnel, B2), espagnol (intermédiaire)
 
 ## 🛠️ Stack
 
