@@ -100,7 +100,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 </tr>
 </table>
 
-**Aussi :** 🌍 prédiction de séismes (85 % de précision) · 📊 Étude du marché des véhicules électriques (visualisation Tableau et article de recherche IEEE, Swinburne) · 🌐 YourVinyl : création complète d'un site web de boutique de vinyles (HTML/CSS/JavaScript, PHP/MySQL : commandes, page manager ; Swinburne) · 🗄️ SQL/MySQL, modélisation ER, XML/JSON (Data Management, Swinburne) · 📱 TrackrPark (MVP d'application mobile : React Native, Firebase, Mapbox, parcours Startup ESILV)
+**Aussi :** 🌍 prédiction de séismes (85 % de précision) · 📊 Étude du marché des véhicules électriques (visualisation Tableau et article de recherche IEEE, Swinburne) · 🌐 YourVinyl : création complète d'un site web de boutique de vinyles (HTML/CSS/JavaScript, PHP/MySQL : commandes, validation côté serveur, statuts, page manager avec connexion ; Swinburne) · 🗄️ SQL/MySQL, modélisation ER, XML/JSON (Data Management, Swinburne) · 📱 TrackrPark (MVP d'application mobile : React Native, Firebase, Mapbox, parcours Startup ESILV)
 
 ## 💼 Expérience
 - **Safran Aircraft Engines** (stage de 10 semaines, 2026) : étude et prototypage de solutions d'automatisation intelligente, 5 prototypes livrés
