@@ -162,8 +162,10 @@ MVP d'application mobile : conception et développement, modèle économique et 
   - machine learning et deep learning, data engineering et bases de données, IA appliquée
   - parcours Startup : gestion de projet agile, conception produit, entrepreneuriat
 - **Swinburne University of Technology** (Melbourne, échange, 2026) : Master of Data Science
-  - unités : Data Management for the Big Data Age, Technology Design Project, Creating Web Applications, Data Visualisation
-  - projets : système multi-agents de recherche (équipe de 5), visualisation de données avec Tableau (marché des véhicules électriques)
+  - Data Management for the Big Data Age : SQL/MySQL (contraintes, vues), modélisation ER, XML/JSON
+  - Technology Design Project : système multi-agents de recherche (équipe de 5, chef d'équipe)
+  - Creating Web Applications : site web YourVinyl, PHP/MySQL (commandes, page manager)
+  - Data Visualisation : étude du marché des véhicules électriques avec Tableau et article de recherche IEEE
 - **Lycée Claude Bernard, Paris** (classes préparatoires, filière PSI, 2021-2024) : physique et sciences de l'ingénieur
 
 **Langues :** français et arabe (natifs), anglais (professionnel, B2), espagnol (intermédiaire)
