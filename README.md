@@ -115,11 +115,10 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
   - KPI et reporting client pour tenir les délais
 
 ## 🎓 Formation
-- **Swinburne University of Technology** (échange, 2026) : Master of Data Science, dont visualisation de données (projet Tableau)
 - **ESILV** (cycle ingénieur généraliste, spécialisation Data Science & IA, 2024-2027)
   - machine learning et deep learning, data engineering et bases de données, IA appliquée
   - parcours Startup : gestion de projet agile, conception produit, entrepreneuriat
-  - anglais : TOEIC 800 (janvier 2026)
+- **Swinburne University of Technology** (échange, 2026) : Master of Data Science, dont visualisation de données (projet Tableau)
 - **Lycée Claude Bernard, Paris** (classes préparatoires, filière PSI, 2021-2024) : physique et sciences de l'ingénieur
 
 ## 🛠️ Stack
