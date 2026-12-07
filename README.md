@@ -67,7 +67,7 @@ Classification de sentiment sur des avis français : TF-IDF, LSTM, CNN (meilleur
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 ### ❤️ [Maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction)
 Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité avec SHAP.
@@ -77,7 +77,7 @@ Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité a
 **[Voir le projet →](https://github.com/NassimLdy/heart-disease-prediction)**
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 ### 🏠 [Prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction)
 Prédiction du prix des logements avec LinearSVR : R² de **0,65** en validation, surapprentissage documenté.
@@ -87,7 +87,7 @@ Prédiction du prix des logements avec LinearSVR : R² de **0,65** en validation
 **[Voir le projet →](https://github.com/NassimLdy/airbnb-price-prediction)**
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 ### 🌱 [Green AI – Robot trieur](https://github.com/NassimLdy/green-ai-waste-sorting-robot)
 Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte carbone de chaque modèle.
@@ -97,22 +97,22 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 **[Voir le projet →](https://github.com/NassimLdy/green-ai-waste-sorting-robot)**
 
 </td>
-</tr>
-</table>
-
-### 🌐 Web, données et mobile
-
-<table>
-<tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### 🌍 Prédiction de séismes
 Modélisation et estimation de la magnitude des événements sismiques : **85 %** de précision.
 
-`Python` `machine learning`
+`machine learning`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+
+### 📊 Visualisation, web et mobile
+
+<table>
+<tr>
+<td width="33%" valign="top">
 
 ### 📊 Marché des véhicules électriques
 Étude du marché en visualisation de données et article de recherche au format IEEE (Swinburne, Data Visualisation).
@@ -120,12 +120,7 @@ Modélisation et estimation de la magnitude des événements sismiques : **85 %*
 `Tableau`
 
 </td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🎵 YourVinyl
 Création complète d'un site web de boutique de vinyles : pages responsives, puis PHP/MySQL (commandes, validation côté serveur, statuts, page manager avec connexion). Swinburne, Creating Web Applications.
@@ -133,7 +128,7 @@ Création complète d'un site web de boutique de vinyles : pages responsives, pu
 `HTML/CSS` `JavaScript` `PHP` `MySQL`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 📱 TrackrPark
 MVP d'application mobile : conception et développement, modèle économique et pitch (parcours Startup ESILV).
