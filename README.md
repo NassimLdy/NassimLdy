@@ -119,7 +119,9 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 - **ESILV** (cycle ingénieur généraliste, spécialisation Data Science & IA, 2024-2027)
   - machine learning et deep learning, data engineering et bases de données, IA appliquée
   - parcours Startup : gestion de projet agile, conception produit, entrepreneuriat
-- **Swinburne University of Technology** (échange, 2026) : Master of Data Science, dont visualisation de données (projet Tableau)
+- **Swinburne University of Technology** (Melbourne, échange, 2026) : Master of Data Science
+  - semestre d'échange du cursus ingénieur ESILV, cours avancés en IA et en data science
+  - projets : système multi-agents de recherche (équipe de 5), visualisation de données avec Tableau (marché des véhicules électriques)
 - **Lycée Claude Bernard, Paris** (classes préparatoires, filière PSI, 2021-2024) : physique et sciences de l'ingénieur
 
 **Langues :** français et arabe (natifs), anglais (professionnel, B2), espagnol (intermédiaire)
