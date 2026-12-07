@@ -120,7 +120,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
   - machine learning et deep learning, data engineering et bases de données, IA appliquée
   - parcours Startup : gestion de projet agile, conception produit, entrepreneuriat
 - **Swinburne University of Technology** (Melbourne, échange, 2026) : Master of Data Science
-  - semestre d'échange du cursus ingénieur ESILV, cours avancés en IA et en data science
+  - unités : Data Management for the Big Data Age, Technology Design Project, Creating Web Applications, Data Visualisation
   - projets : système multi-agents de recherche (équipe de 5), visualisation de données avec Tableau (marché des véhicules électriques)
 - **Lycée Claude Bernard, Paris** (classes préparatoires, filière PSI, 2021-2024) : physique et sciences de l'ingénieur
 
