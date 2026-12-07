@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Nassim%20Loudiyi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%26%20AI%20Engineering%20Student&descSize=20&descAlignY=60" width="100%" alt="Nassim Loudiyi"/>
+<h1>Nassim Loudiyi</h1>
+<h3>Data Science &amp; AI Engineering Student</h3>
 
 **Élève-ingénieur Data Science & IA · ESILV Paris × Swinburne University (Melbourne)**
 
 ![Stage](https://img.shields.io/badge/Recherche-stage%206%20mois%20data%20science-2ea44f?style=for-the-badge)
-![ESILV](https://img.shields.io/badge/ESILV-DIA%205%C2%B7%20ann%C3%A9e-0b5fff?style=for-the-badge)
+![ESILV](https://img.shields.io/badge/ESILV-5%C3%A8me%20ann%C3%A9e%20ing%C3%A9nieur-0b5fff?style=for-the-badge)
 ![Swinburne](https://img.shields.io/badge/Swinburne-Master%20of%20Data%20Science-c8102e?style=for-the-badge)
 
 </div>
@@ -43,4 +44,3 @@ Je conçois des modèles de machine learning et des systèmes d'IA, du **NLP** a
 ### 📫 Contact
 [nassim.loudiyi@edu.devinci.fr](mailto:nassim.loudiyi@edu.devinci.fr)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=90&section=footer" width="100%" alt=""/>
