@@ -109,7 +109,10 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
   - validation de documents par IA (Power Automate et AI Builder, circuit d'approbation dans Teams)
   - pipeline Python de réception et de visualisation de paquets de données
   - veille automatique avec n8n et un LLM local (Ollama)
-- **Chapelec** (chargé d'affaires, 4 mois, 2024) : automatisation du reporting financier sous Excel (macros, alertes automatiques, tri des données) et mise en place de KPI de suivi des coûts et des délais
+- **Chapelec** (chargé d'affaires, 4 mois, 2024)
+  - automatisation du reporting financier sous Excel : macros, alertes automatiques, tri des données
+  - suivi budgétaire et analyse des coûts de plusieurs chantiers
+  - KPI et reporting client pour tenir les délais
 
 ## 🎓 Formation
 - **ESILV** : cycle ingénieur, spécialisation Data Science & IA (2024-2027)
