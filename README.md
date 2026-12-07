@@ -16,6 +16,18 @@
 ### 🔎 À propos
 Je conçois des modèles de machine learning et des systèmes d'IA, du **NLP** au **deep learning**, avec un intérêt particulier pour la **modélisation** et pour une IA **sobre en énergie**. Actuellement en échange à Melbourne, à la recherche d'un **stage de 6 mois en data science / modélisation quantitative**.
 
+---
+
+### 🎓 Formation
+- **ESILV** (Paris) : cycle ingénieur, spécialisation **Data Science & IA** (2024-2027)
+- **Swinburne University of Technology** (Melbourne) : échange, Master of Data Science (2026)
+
+### 💼 Expérience
+- **Safran** (stage, 10 semaines, 2026) : état de l'art de l'automatisation et de l'IA, POC en Python, validation de documents par IA (Power Automate), veille automatique résumée par IA (n8n)
+- **Chapelec** : chargé d'affaires, automatisation de processus sous Excel
+
+---
+
 ### 🚀 Projets phares
 
 | Projet | Description | Stack |
@@ -23,11 +35,15 @@ Je conçois des modèles de machine learning et des systèmes d'IA, du **NLP** a
 | [**MedKG**](https://github.com/NassimLdy/MedKG) | Graphe de connaissances médical : crawl Wikipedia, extraction d'entités, RDF/OWL, embeddings (TransE, DistMult) et chatbot RAG avec LLM local | `Python` `spaCy` `RDF/OWL` `Ollama` |
 | [**Green AI – Robot trieur**](https://github.com/NassimLdy/green-ai-waste-sorting-robot) | Classification de déchets (CNN, MobileNetV2 ~88 %, ResNet18 ~87 %) et mesure de l'empreinte carbone de chaque modèle | `PyTorch` `CodeCarbon` `Pygame` |
 
+---
+
 ### 🧠 Aussi
 - **Systèmes multi-agents** : orchestrateur LangGraph + LLM Llama en local
 - **Machine learning** : prix Airbnb, risque d'AVC (95 %), événements sismiques (85 %)
 - **Recherche d'information** : BM25, LSA, SBERT sur des avis TripAdvisor
 - **Data visualisation** : Tableau, étude du marché des véhicules électriques
+
+---
 
 ### 🛠️ Stack
 
@@ -40,6 +56,8 @@ Je conçois des modèles de machine learning et des systèmes d'IA, du **NLP** a
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+---
 
 ### 📫 Contact
 [nassim.loudiyi@edu.devinci.fr](mailto:nassim.loudiyi@edu.devinci.fr)
