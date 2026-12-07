@@ -34,6 +34,9 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**, ResNet18 **~87 %**) et m
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -56,6 +59,9 @@ Agents planificateur, recherche, vérificateur et synthétiseur qui produisent u
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
