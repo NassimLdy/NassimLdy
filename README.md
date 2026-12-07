@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Nassim Loudiyi — Data Science & AI Engineering Student" width="100%"/>
 
-**🔎 À la recherche d'un stage de 6 mois en data science / modélisation quantitative**
+**🔎 À la recherche d'un stage de 6 mois en data science **
 
 </div>
 
