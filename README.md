@@ -36,7 +36,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**, ResNet18 **~87 %**) et m
 </tr>
 </table>
 
-**Aussi :** 🤖 système multi-agents (LangGraph + Llama local) · 📈 prix Airbnb, risque d'AVC (95 %), séismes (85 %) · 🔍 BM25 / LSA / SBERT sur avis TripAdvisor · 📊 Tableau (marché des véhicules électriques)
+**Aussi :** 🤖 système multi-agents (LangGraph + Llama local) · ❤️ [prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction) (CatBoost, SHAP, 99 % d'accuracy) · 📈 prix Airbnb, séismes (85 %) · 🔍 BM25 / LSA / SBERT sur avis TripAdvisor · 📊 Tableau (marché des véhicules électriques)
 
 ## 💼 Expérience
 - **Safran** (stage, 2026) : automatisation et IA, POC Python, validation de documents par IA, veille automatique avec n8n
