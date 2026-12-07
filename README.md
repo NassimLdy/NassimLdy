@@ -100,7 +100,49 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 </tr>
 </table>
 
-**Aussi :** 🌍 prédiction de séismes (85 % de précision) · 📊 Étude du marché des véhicules électriques (visualisation Tableau et article de recherche IEEE, Swinburne) · 🌐 YourVinyl : création complète d'un site web de boutique de vinyles (HTML/CSS/JavaScript, PHP/MySQL : commandes, validation côté serveur, statuts, page manager avec connexion ; Swinburne) · 🗄️ SQL/MySQL, modélisation ER, XML/JSON (Data Management, Swinburne) · 📱 TrackrPark (MVP d'application mobile : React Native, Firebase, Mapbox, parcours Startup ESILV)
+### 🌐 Web, données et mobile
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 Prédiction de séismes
+Modélisation et estimation de la magnitude des événements sismiques : **85 %** de précision.
+
+`Python` `machine learning`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Marché des véhicules électriques
+Étude du marché en visualisation de données et article de recherche au format IEEE (Swinburne, Data Visualisation).
+
+`Tableau`
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎵 YourVinyl
+Création complète d'un site web de boutique de vinyles : pages responsives, puis PHP/MySQL (commandes, validation côté serveur, statuts, page manager avec connexion). Swinburne, Creating Web Applications.
+
+`HTML/CSS` `JavaScript` `PHP` `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 TrackrPark
+MVP d'application mobile : conception et développement, modèle économique et pitch (parcours Startup ESILV).
+
+`React Native` `Firebase` `Mapbox`
+
+</td>
+</tr>
+</table>
 
 ## 💼 Expérience
 - **Safran Aircraft Engines** (stage de 10 semaines, 2026) : étude et prototypage de solutions d'automatisation intelligente, 5 prototypes livrés
