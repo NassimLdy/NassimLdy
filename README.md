@@ -36,7 +36,7 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**, ResNet18 **~87 %**) et m
 </tr>
 </table>
 
-**Aussi :** 🤖 système multi-agents (LangGraph + Llama local) · ❤️ [prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction) (CatBoost, SHAP, 99 % d'accuracy) · 🏠 [prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction) (scikit-learn, LinearSVR) · 🔍 [recommandation TripAdvisor](https://github.com/NassimLdy/tripadvisor-recommendation-ir) (BM25, LSA, SBERT) · 💬 [sentiment d'avis d'assurance](https://github.com/NassimLdy/nlp-insurance-reviews) (TF-IDF, LSTM, CNN) · 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
+**Aussi :** 🤖 [recherche multi-agents](https://github.com/NassimLdy/multi-agent-deep-research) (LangGraph + Llama local, projet d'équipe) · ❤️ [prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction) (CatBoost, SHAP, 99 % d'accuracy) · 🏠 [prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction) (scikit-learn, LinearSVR) · 🔍 [recommandation TripAdvisor](https://github.com/NassimLdy/tripadvisor-recommendation-ir) (BM25, LSA, SBERT) · 💬 [sentiment d'avis d'assurance](https://github.com/NassimLdy/nlp-insurance-reviews) (TF-IDF, LSTM, CNN) · 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
 
 ## 💼 Expérience
 - **Safran** (stage, 2026) : automatisation et IA, POC Python, validation de documents par IA, veille automatique avec n8n
