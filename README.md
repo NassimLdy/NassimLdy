@@ -2,12 +2,12 @@
 
 <img src="assets/banner.svg" alt="Nassim Loudiyi — Data Science & AI Engineering Student" width="100%"/>
 
-**🔎 À la recherche d'un stage de 6 mois en data science **
+**🔎 À la recherche d'un stage de 6 mois en data science et automatisation**
 
 </div>
 
 ## 👋 À propos
-Je conçois des modèles de machine learning et des systèmes d'IA, du **NLP** au **deep learning**, avec un intérêt pour la **modélisation** et pour une IA **sobre en énergie**.
+Étudiant ingénieur en data science & IA. Je construis des modèles de machine learning (**NLP**, **deep learning**), j'automatise des processus (**Python**, **n8n**, **Excel**) et je m'intéresse à une IA **sobre en énergie**.
 
 ## 🚀 Projets
 
