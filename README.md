@@ -103,7 +103,12 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 **Aussi :** 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
 
 ## 💼 Expérience
-- **Safran** (stage, 2026) : automatisation et IA, POC Python, validation de documents par IA, veille automatique avec n8n
+- **Safran Aircraft Engines** (stage de 10 semaines, 2026) : étude et prototypage de solutions d'automatisation intelligente, 5 prototypes livrés
+  - outil Python d'export de données vers Excel (connexion MySQL en lecture seule)
+  - génération automatique de documents Word et PDF/A à partir d'un formulaire
+  - validation de documents par IA (Power Automate et AI Builder, circuit d'approbation dans Teams)
+  - pipeline Python de réception et de visualisation de paquets de données
+  - veille automatique avec n8n et un LLM local (Ollama)
 - **Chapelec** : chargé d'affaires, automatisation Excel
 
 ## 🎓 Formation
