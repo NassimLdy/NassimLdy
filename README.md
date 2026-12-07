@@ -34,9 +34,53 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**, ResNet18 **~87 %**) et m
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ❤️ [Prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction)
+Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité des prédictions avec SHAP.
+
+`CatBoost` `SHAP` `scikit-learn`
+
+**[Voir le projet →](https://github.com/NassimLdy/heart-disease-prediction)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [Recherche multi-agents](https://github.com/NassimLdy/multi-agent-deep-research)
+Agents planificateur, recherche, vérificateur et synthétiseur qui produisent un rapport dont chaque fait est lié à une citation vérifiée. Projet d'équipe.
+
+`LangGraph` `Ollama` `Llama 3.1`
+
+**[Voir le projet →](https://github.com/NassimLdy/multi-agent-deep-research)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 [Recommandation TripAdvisor](https://github.com/NassimLdy/tripadvisor-recommendation-ir)
+Recommander des lieux similaires à partir des avis seuls : **BM25** devant SBERT et LSA, évalués par l'erreur de rang.
+
+`BM25` `SBERT` `LSA`
+
+**[Voir le projet →](https://github.com/NassimLdy/tripadvisor-recommendation-ir)**
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 [Sentiment d'avis d'assurance](https://github.com/NassimLdy/nlp-insurance-reviews)
+Classification de sentiment sur des avis français : TF-IDF, LSTM, CNN (meilleur : **73,6 %**) ; limites documentées dans le README.
+
+`TensorFlow` `scikit-learn` `NLP`
+
+**[Voir le projet →](https://github.com/NassimLdy/nlp-insurance-reviews)**
+
+</td>
+</tr>
 </table>
 
-**Aussi :** 🤖 [recherche multi-agents](https://github.com/NassimLdy/multi-agent-deep-research) (LangGraph + Llama local, projet d'équipe) · ❤️ [prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction) (CatBoost, SHAP, 99 % d'accuracy) · 🏠 [prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction) (scikit-learn, LinearSVR) · 🔍 [recommandation TripAdvisor](https://github.com/NassimLdy/tripadvisor-recommendation-ir) (BM25, LSA, SBERT) · 💬 [sentiment d'avis d'assurance](https://github.com/NassimLdy/nlp-insurance-reviews) (TF-IDF, LSTM, CNN) · 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
+**Aussi :** 🏠 [prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction) (scikit-learn, LinearSVR) · 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
 
 ## 💼 Expérience
 - **Safran** (stage, 2026) : automatisation et IA, POC Python, validation de documents par IA, veille automatique avec n8n
