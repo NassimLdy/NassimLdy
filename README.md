@@ -11,6 +11,8 @@
 
 ## 🚀 Projets
 
+### 🧠 NLP, LLM et recherche d'information
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -21,31 +23,6 @@ Graphe de connaissances médical : crawl Wikipedia, extraction d'entités, RDF/O
 `Python` `spaCy` `RDF/OWL` `Ollama`
 
 **[Voir le projet →](https://github.com/NassimLdy/MedKG)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 [Green AI – Robot trieur](https://github.com/NassimLdy/green-ai-waste-sorting-robot)
-Classification de déchets (CNN, MobileNetV2 **~88 %**, ResNet18 **~87 %**) et mesure de l'empreinte carbone de chaque modèle.
-
-`PyTorch` `CodeCarbon` `Pygame`
-
-**[Voir le projet →](https://github.com/NassimLdy/green-ai-waste-sorting-robot)**
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ❤️ [Prédiction de maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction)
-Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité des prédictions avec SHAP.
-
-`CatBoost` `SHAP` `scikit-learn`
-
-**[Voir le projet →](https://github.com/NassimLdy/heart-disease-prediction)**
 
 </td>
 <td width="50%" valign="top">
@@ -86,7 +63,44 @@ Classification de sentiment sur des avis français : TF-IDF, LSTM, CNN (meilleur
 </tr>
 </table>
 
-**Aussi :** 🏠 [prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction) (scikit-learn, LinearSVR) · 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
+### 📈 Machine learning et IA frugale
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ❤️ [Maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction)
+Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité avec SHAP.
+
+`CatBoost` `SHAP` `scikit-learn`
+
+**[Voir le projet →](https://github.com/NassimLdy/heart-disease-prediction)**
+
+</td>
+<td width="33%" valign="top">
+
+### 🏠 [Prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction)
+Prédiction du prix des logements avec LinearSVR : R² de **0,65** en validation, surapprentissage documenté.
+
+`scikit-learn` `LinearSVR`
+
+**[Voir le projet →](https://github.com/NassimLdy/airbnb-price-prediction)**
+
+</td>
+<td width="33%" valign="top">
+
+### 🌱 [Green AI – Robot trieur](https://github.com/NassimLdy/green-ai-waste-sorting-robot)
+Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte carbone de chaque modèle.
+
+`PyTorch` `CodeCarbon` `Pygame`
+
+**[Voir le projet →](https://github.com/NassimLdy/green-ai-waste-sorting-robot)**
+
+</td>
+</tr>
+</table>
+
+**Aussi :** 🌍 prédiction de séismes · 📊 Tableau (marché des véhicules électriques)
 
 ## 💼 Expérience
 - **Safran** (stage, 2026) : automatisation et IA, POC Python, validation de documents par IA, veille automatique avec n8n
