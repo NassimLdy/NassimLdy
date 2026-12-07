@@ -42,8 +42,8 @@ Agents planificateur, recherche, vérificateur et synthétiseur qui produisent u
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 [Recommandation TripAdvisor](https://github.com/NassimLdy/tripadvisor-recommendation-ir)
-Recommander des lieux similaires à partir des avis seuls : **BM25** devant SBERT et LSA, évalués par l'erreur de rang.
+### 🔍 [Analyse d'avis TripAdvisor (recherche d'information, NLP)](https://github.com/NassimLdy/tripadvisor-recommendation-ir)
+Optimisation du classement des avis et aide au choix des utilisateurs, avec **BM25**, LSA et SBERT : BM25 devant, évalué par l'erreur de rang.
 
 `BM25` `SBERT` `LSA`
 
