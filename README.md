@@ -18,7 +18,7 @@
 <td width="50%" valign="top">
 
 ### 🧬 [MedKG](https://github.com/NassimLdy/MedKG)
-Graphe de connaissances médical : crawl Wikipedia, extraction d'entités, RDF/OWL, embeddings (TransE, DistMult) et **chatbot RAG** avec LLM local.
+Graphe de connaissances médical (**117 579 relations**) : crawl Wikipedia, extraction d'entités, RDF/OWL, embeddings (TransE, DistMult) et **chatbot RAG** avec LLM local.
 
 `Python` `spaCy` `RDF/OWL` `Ollama`
 
@@ -28,7 +28,7 @@ Graphe de connaissances médical : crawl Wikipedia, extraction d'entités, RDF/O
 <td width="50%" valign="top">
 
 ### 🤖 [Recherche multi-agents](https://github.com/NassimLdy/multi-agent-deep-research)
-Agents planificateur, recherche, vérificateur et synthétiseur qui produisent un rapport dont chaque fait est lié à une citation vérifiée. Projet d'équipe de 5, dont j'étais le chef d'équipe.
+Agents planificateur, recherche, vérificateur et synthétiseur qui produisent un rapport dont chaque fait est lié à une citation vérifiée : **83 %** des phrases confirmées par leur source, contre 47 % avec une seule IA. Projet d'équipe de 5, dont j'étais le chef d'équipe.
 
 `LangGraph` `Ollama` `Llama 3.1`
 
@@ -43,7 +43,7 @@ Agents planificateur, recherche, vérificateur et synthétiseur qui produisent u
 <td width="50%" valign="top">
 
 ### 🔍 [Analyse d'avis TripAdvisor (recherche d'information, NLP)](https://github.com/NassimLdy/tripadvisor-recommendation-ir)
-Optimisation du classement des avis et aide au choix des utilisateurs, avec **BM25**, LSA et SBERT : BM25 devant, évalué par l'erreur de rang.
+Recommandation de lieux similaires d'après **153 000 avis**, avec BM25, LSA et SBERT : BM25 est la plus précise, évalué par l'erreur de rang.
 
 `BM25` `SBERT` `LSA`
 
@@ -53,7 +53,7 @@ Optimisation du classement des avis et aide au choix des utilisateurs, avec **BM
 <td width="50%" valign="top">
 
 ### 💬 [Sentiment d'avis d'assurance](https://github.com/NassimLdy/nlp-insurance-reviews)
-Classification de sentiment sur des avis français : TF-IDF, LSTM, CNN (meilleur : **73,6 %**) ; limites documentées dans le README.
+Classification de sentiment sur **34 400 avis** français : 6 modèles testés (TF-IDF, LSTM, CNN), jusqu'à **73,6 %** de bonnes réponses (CNN) ; limites documentées dans le README.
 
 `TensorFlow` `scikit-learn` `NLP`
 
@@ -70,7 +70,7 @@ Classification de sentiment sur des avis français : TF-IDF, LSTM, CNN (meilleur
 <td width="33%" valign="top">
 
 ### ❤️ [Maladie cardiaque](https://github.com/NassimLdy/heart-disease-prediction)
-Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité avec SHAP.
+Détection de la maladie à partir de 13 mesures cliniques : CatBoost réglé (**99 %** de bonnes réponses sur 200 patients de test) et explicabilité avec SHAP.
 
 `CatBoost` `SHAP` `scikit-learn`
 
@@ -80,7 +80,7 @@ Pipeline ML complet : CatBoost réglé (**99 %** d'accuracy) et explicabilité a
 <td width="33%" valign="top">
 
 ### 🏠 [Prix Airbnb](https://github.com/NassimLdy/airbnb-price-prediction)
-Prédiction du prix des logements avec LinearSVR : R² de **0,65** en validation, surapprentissage documenté.
+Estimation du prix des logements avec LinearSVR : environ **65 % d'erreur en moins** qu'avec un prix moyen (R² 0,65 en validation), surapprentissage documenté.
 
 `scikit-learn` `LinearSVR`
 
@@ -130,7 +130,7 @@ MVP d'application mobile : conception et développement, modèle économique et 
 
 ## 💼 Expérience
 - **Safran Aircraft Engines** (stage de 3 mois, 2026) : automatisation intelligente
-  - 5 prototypes d'automatisation livrés (Python, n8n, Power Automate, SQL, PowerApp), travaux confidentiels
+  - 5 prototypes d'automatisation livrés (Python, n8n, Power Automate, SQL, PowerApp), travaux confidentiels : export Excel d'une base interne (~2 min → ~10 s), générateur de documents (~20 min → ~2 min), validation de documents Power Automate (5-10 min → 1-2 min)
   - état de l'art des outils d'automatisation et d'IA (no-code, LLM), identification des cas d'usage du département, analyse des coûts d'adoption et recommandations
 - **Chapelec** (chargé d'affaires, 4 mois, 2024)
   - coordination d'équipes techniques et structuration des processus opérationnels sur plusieurs sites
