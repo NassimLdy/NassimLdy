@@ -151,7 +151,7 @@ MVP d'application mobile : conception et développement, modèle économique et 
 
 ## 💼 Expérience
 - **Safran Aircraft Engines** (stage de 3 mois, 2026) : automatisation intelligente et prototypage IA
-  - 5 prototypes d'automatisation livrés (Python, n8n, Power Automate + IA, SQL, PowerApp), travaux confidentiels
+  - 5 prototypes d'automatisation livrés (Python, n8n, Power Automate, SQL, PowerApp), travaux confidentiels
   - état de l'art des outils d'automatisation et d'IA (no-code, LLM), identification des cas d'usage du département, analyse des coûts d'adoption et recommandations
 - **Chapelec** (chargé d'affaires, 4 mois, 2024)
   - coordination d'équipes techniques et structuration des processus opérationnels sur plusieurs sites
