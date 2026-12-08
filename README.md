@@ -100,27 +100,6 @@ Classification de déchets (CNN, MobileNetV2 **~88 %**) et mesure de l'empreinte
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 Prédiction de séismes
-Modélisation et estimation de la magnitude des événements sismiques : **85 %** de précision.
-
-`machine learning`
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Marché des véhicules électriques
-Étude du marché en visualisation de données et article de recherche au format IEEE (Swinburne, Data Visualisation).
-
-`Tableau`
-
-</td>
-</tr>
-</table>
-
 ### ⚙️ Automatisation
 - **Documents par IA (Power Automate) :** IA entraînée à détecter les champs, approbation Teams, tri selon la décision.
 - **Outils d'automatisation (Python) :** traitement automatique de fichiers et documents (classement, extraction, remplissage, reporting Excel), avec interface graphique : il suffit d'ouvrir l'outil, sans passer par un logiciel.
@@ -150,7 +129,7 @@ MVP d'application mobile : conception et développement, modèle économique et 
 </table>
 
 ## 💼 Expérience
-- **Safran Aircraft Engines** (stage de 3 mois, 2026) : automatisation intelligente et prototypage IA
+- **Safran Aircraft Engines** (stage de 3 mois, 2026) : automatisation intelligente
   - 5 prototypes d'automatisation livrés (Python, n8n, Power Automate, SQL, PowerApp), travaux confidentiels
   - état de l'art des outils d'automatisation et d'IA (no-code, LLM), identification des cas d'usage du département, analyse des coûts d'adoption et recommandations
 - **Chapelec** (chargé d'affaires, 4 mois, 2024)
