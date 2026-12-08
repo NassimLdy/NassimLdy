@@ -177,4 +177,5 @@ MVP d'application mobile : conception et développement, modèle économique et 
 <img src="assets/stack.svg" alt="Stack technique" width="900"/>
 
 ## 📫 Contact
-✉️ [nassim.loudiyi@edu.devinci.fr](mailto:nassim.loudiyi@edu.devinci.fr)
+✉️ [nassim.loudiyi@edu.devinci.fr](mailto:nassim.loudiyi@edu.devinci.fr)  
+💼 [linkedin.com/in/nassim-loudiyi](https://www.linkedin.com/in/nassim-loudiyi/)
