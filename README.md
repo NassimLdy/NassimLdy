@@ -128,7 +128,7 @@ Modélisation et estimation de la magnitude des événements sismiques : **85 %*
 <td width="50%" valign="top">
 
 ### 🎵 YourVinyl
-Création complète d'un site web de boutique de vinyles : pages responsives, puis PHP/MySQL (commandes, validation côté serveur, statuts, page manager avec connexion). Swinburne, Creating Web Applications.
+Création complète d'un site web de boutique de vinyles : pages responsives, puis PHP/MySQL (commandes, validation côté serveur). Swinburne, Creating Web Applications.
 
 `HTML/CSS` `JavaScript` `PHP` `MySQL`
 
